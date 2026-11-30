@@ -298,8 +298,8 @@ lib/
 
 ## Authors
 
-- Giorgos Galatidis — giorgos.galatidis@alumnos.upm.es
-- Murat Kockar — murat.kockar@alumnos.upm.es
+- Giorgos Galatidis — https://github.com/Giorgos453 - giorgos.galatidis@alumnos.upm.es
+- Murat Kockar — https://github.com/Muro68 - murat.kockar@alumnos.upm.es
 
 **Universidad Politécnica de Madrid** — Mobile App Development Course. **Professor:** Bernardo Tabuenca.
 Workload distribution between members: **50% / 50%**.
